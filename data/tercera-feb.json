@@ -2,7 +2,7 @@
   "version": 1,
   "seasons": {
     "F2026": {
-      "updatedAt": 1797012514302,
+      "updatedAt": 1797094364034,
       "calendar": [
         {
           "idPartido": 2537571,
@@ -5848,7 +5848,7 @@
           }
         },
         "10": {
-          "savedAt": 1797012511984,
+          "savedAt": 1797094360811,
           "closed": false,
           "data": {
             "competition": "TERCERA_EA",
@@ -5900,7 +5900,7 @@
                 "stale": false,
                 "label": "Final",
                 "timeUnknown": false,
-                "checkedAt": 1797012511984
+                "checkedAt": 1797094360811
               },
               {
                 "code": 2537637,
@@ -5920,7 +5920,7 @@
                 "label": "Final",
                 "timeUnknown": false,
                 "statsUrl": "/estadistiques-feb.html?partit=2537637&jornada=10",
-                "checkedAt": 1797012511984
+                "checkedAt": 1797094360811
               },
               {
                 "code": 2537638,
@@ -5939,7 +5939,7 @@
                 "stale": false,
                 "label": "Final",
                 "timeUnknown": false,
-                "checkedAt": 1797012511984
+                "checkedAt": 1797094360811
               },
               {
                 "code": 2537640,
@@ -5958,7 +5958,7 @@
                 "stale": false,
                 "label": "Final",
                 "timeUnknown": false,
-                "checkedAt": 1797012511984
+                "checkedAt": 1797094360811
               },
               {
                 "code": 2537639,
@@ -5977,7 +5977,7 @@
                 "stale": false,
                 "label": "Final",
                 "timeUnknown": false,
-                "checkedAt": 1797012511984
+                "checkedAt": 1797094360811
               },
               {
                 "code": 2537636,
@@ -5996,7 +5996,7 @@
                 "stale": false,
                 "label": "Final",
                 "timeUnknown": false,
-                "checkedAt": 1797012511984
+                "checkedAt": 1797094360811
               },
               {
                 "code": 2537634,
@@ -6012,7 +6012,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012511984
+                "checkedAt": 1797094360811
               }
             ],
             "standings": {
@@ -6121,18 +6121,18 @@
                   ]
                 }
               ],
-              "at": 1797012511984,
+              "at": 1797094360811,
               "stale": false,
               "refreshing": false
             },
             "standingsNote": "Classificació oficial · Jornada 10",
-            "generatedAt": 1797012511984,
+            "generatedAt": 1797094360811,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "11": {
-          "savedAt": 1797012512135,
+          "savedAt": 1797094361593,
           "closed": false,
           "data": {
             "competition": "TERCERA_EA",
@@ -6180,8 +6180,8 @@
                 "score": null,
                 "stale": false,
                 "label": "Pendent",
-                "timeUnknown": false,
-                "checkedAt": 1797012512135
+                "checkedAt": 1797094361591,
+                "timeUnknown": false
               },
               {
                 "code": 2537646,
@@ -6196,8 +6196,8 @@
                 "score": null,
                 "stale": false,
                 "label": "Pendent",
-                "timeUnknown": false,
-                "checkedAt": 1797012512135
+                "checkedAt": 1797094361591,
+                "timeUnknown": false
               },
               {
                 "code": 2537647,
@@ -6212,8 +6212,8 @@
                 "score": null,
                 "stale": false,
                 "label": "Pendent",
-                "timeUnknown": false,
-                "checkedAt": 1797012512135
+                "checkedAt": 1797094361591,
+                "timeUnknown": false
               },
               {
                 "code": 2537645,
@@ -6228,8 +6228,8 @@
                 "score": null,
                 "stale": false,
                 "label": "Pendent",
-                "timeUnknown": false,
-                "checkedAt": 1797012512135
+                "checkedAt": 1797094361591,
+                "timeUnknown": false
               },
               {
                 "code": 2537641,
@@ -6244,8 +6244,8 @@
                 "score": null,
                 "stale": false,
                 "label": "Pendent",
-                "timeUnknown": false,
-                "checkedAt": 1797012512135
+                "checkedAt": 1797094361591,
+                "timeUnknown": false
               },
               {
                 "code": 2537643,
@@ -6260,8 +6260,8 @@
                 "score": null,
                 "stale": false,
                 "label": "Pendent",
-                "timeUnknown": false,
-                "checkedAt": 1797012512135
+                "checkedAt": 1797094361591,
+                "timeUnknown": false
               },
               {
                 "code": 2537642,
@@ -6276,19 +6276,19 @@
                 "score": null,
                 "stale": false,
                 "label": "Pendent",
-                "timeUnknown": false,
-                "checkedAt": 1797012512135
+                "checkedAt": 1797094361591,
+                "timeUnknown": false
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 11",
-            "generatedAt": 1797012512135,
+            "generatedAt": 1797094361593,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "12": {
-          "savedAt": 1797012512277,
+          "savedAt": 1797094361747,
           "closed": false,
           "data": {
             "competition": "TERCERA_EA",
@@ -6337,7 +6337,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512277
+                "checkedAt": 1797094361747
               },
               {
                 "code": 2537651,
@@ -6353,7 +6353,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512277
+                "checkedAt": 1797094361747
               },
               {
                 "code": 2537653,
@@ -6369,7 +6369,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512277
+                "checkedAt": 1797094361747
               },
               {
                 "code": 2537654,
@@ -6385,7 +6385,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512277
+                "checkedAt": 1797094361747
               },
               {
                 "code": 2537652,
@@ -6401,7 +6401,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512277
+                "checkedAt": 1797094361747
               },
               {
                 "code": 2537648,
@@ -6417,7 +6417,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512277
+                "checkedAt": 1797094361747
               },
               {
                 "code": 2537649,
@@ -6433,18 +6433,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512277
+                "checkedAt": 1797094361747
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 12",
-            "generatedAt": 1797012512277,
+            "generatedAt": 1797094361747,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "13": {
-          "savedAt": 1797012512419,
+          "savedAt": 1797094361902,
           "closed": false,
           "data": {
             "competition": "TERCERA_EA",
@@ -6493,7 +6493,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512419
+                "checkedAt": 1797094361902
               },
               {
                 "code": 2537660,
@@ -6509,7 +6509,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512419
+                "checkedAt": 1797094361902
               },
               {
                 "code": 2537661,
@@ -6525,7 +6525,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512419
+                "checkedAt": 1797094361902
               },
               {
                 "code": 2537657,
@@ -6541,7 +6541,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512419
+                "checkedAt": 1797094361902
               },
               {
                 "code": 2537658,
@@ -6557,7 +6557,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512419
+                "checkedAt": 1797094361902
               },
               {
                 "code": 2537656,
@@ -6573,7 +6573,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512419
+                "checkedAt": 1797094361902
               },
               {
                 "code": 2537655,
@@ -6589,18 +6589,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512419
+                "checkedAt": 1797094361902
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 13",
-            "generatedAt": 1797012512419,
+            "generatedAt": 1797094361902,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "14": {
-          "savedAt": 1797012512562,
+          "savedAt": 1797094362057,
           "closed": false,
           "data": {
             "competition": "TERCERA_EA",
@@ -6649,7 +6649,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512561
+                "checkedAt": 1797094362057
               },
               {
                 "code": 2537665,
@@ -6665,7 +6665,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512561
+                "checkedAt": 1797094362057
               },
               {
                 "code": 2537664,
@@ -6681,7 +6681,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512561
+                "checkedAt": 1797094362057
               },
               {
                 "code": 2537663,
@@ -6697,7 +6697,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512561
+                "checkedAt": 1797094362057
               },
               {
                 "code": 2537666,
@@ -6713,7 +6713,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512561
+                "checkedAt": 1797094362057
               },
               {
                 "code": 2537668,
@@ -6729,7 +6729,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512561
+                "checkedAt": 1797094362057
               },
               {
                 "code": 2537662,
@@ -6745,18 +6745,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512561
+                "checkedAt": 1797094362057
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 14",
-            "generatedAt": 1797012512561,
+            "generatedAt": 1797094362057,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "15": {
-          "savedAt": 1797012512704,
+          "savedAt": 1797094362211,
           "closed": false,
           "data": {
             "competition": "TERCERA_EA",
@@ -6805,7 +6805,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512704
+                "checkedAt": 1797094362210
               },
               {
                 "code": 2537674,
@@ -6821,7 +6821,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512704
+                "checkedAt": 1797094362210
               },
               {
                 "code": 2537672,
@@ -6837,7 +6837,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512704
+                "checkedAt": 1797094362210
               },
               {
                 "code": 2537669,
@@ -6853,7 +6853,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512704
+                "checkedAt": 1797094362210
               },
               {
                 "code": 2537671,
@@ -6869,7 +6869,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512704
+                "checkedAt": 1797094362210
               },
               {
                 "code": 2537670,
@@ -6885,7 +6885,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512704
+                "checkedAt": 1797094362210
               },
               {
                 "code": 2537673,
@@ -6901,18 +6901,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512704
+                "checkedAt": 1797094362210
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 15",
-            "generatedAt": 1797012512704,
+            "generatedAt": 1797094362210,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "16": {
-          "savedAt": 1797012512847,
+          "savedAt": 1797094362366,
           "closed": false,
           "data": {
             "competition": "TERCERA_EA",
@@ -6961,7 +6961,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512847
+                "checkedAt": 1797094362366
               },
               {
                 "code": 2537680,
@@ -6977,7 +6977,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512847
+                "checkedAt": 1797094362366
               },
               {
                 "code": 2537676,
@@ -6993,7 +6993,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512847
+                "checkedAt": 1797094362366
               },
               {
                 "code": 2537679,
@@ -7009,7 +7009,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512847
+                "checkedAt": 1797094362366
               },
               {
                 "code": 2537678,
@@ -7025,7 +7025,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512847
+                "checkedAt": 1797094362366
               },
               {
                 "code": 2537681,
@@ -7041,7 +7041,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512847
+                "checkedAt": 1797094362366
               },
               {
                 "code": 2537677,
@@ -7057,18 +7057,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012512847
+                "checkedAt": 1797094362366
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 16",
-            "generatedAt": 1797012512847,
+            "generatedAt": 1797094362366,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "17": {
-          "savedAt": 1797012513008,
+          "savedAt": 1797094362521,
           "closed": false,
           "data": {
             "competition": "TERCERA_EA",
@@ -7117,7 +7117,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513008
+                "checkedAt": 1797094362521
               },
               {
                 "code": 2537687,
@@ -7133,7 +7133,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513008
+                "checkedAt": 1797094362521
               },
               {
                 "code": 2537683,
@@ -7149,7 +7149,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513008
+                "checkedAt": 1797094362521
               },
               {
                 "code": 2537686,
@@ -7165,7 +7165,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513008
+                "checkedAt": 1797094362521
               },
               {
                 "code": 2537684,
@@ -7181,7 +7181,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513008
+                "checkedAt": 1797094362521
               },
               {
                 "code": 2537685,
@@ -7197,7 +7197,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513008
+                "checkedAt": 1797094362521
               },
               {
                 "code": 2537688,
@@ -7213,18 +7213,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513008
+                "checkedAt": 1797094362521
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 17",
-            "generatedAt": 1797012513008,
+            "generatedAt": 1797094362521,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "18": {
-          "savedAt": 1797012513165,
+          "savedAt": 1797094362676,
           "closed": false,
           "data": {
             "competition": "TERCERA_EA",
@@ -7273,7 +7273,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513165
+                "checkedAt": 1797094362676
               },
               {
                 "code": 2537695,
@@ -7289,7 +7289,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513165
+                "checkedAt": 1797094362676
               },
               {
                 "code": 2537694,
@@ -7305,7 +7305,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513165
+                "checkedAt": 1797094362676
               },
               {
                 "code": 2537693,
@@ -7321,7 +7321,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513165
+                "checkedAt": 1797094362676
               },
               {
                 "code": 2537696,
@@ -7337,7 +7337,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513165
+                "checkedAt": 1797094362676
               },
               {
                 "code": 2537690,
@@ -7353,7 +7353,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513165
+                "checkedAt": 1797094362676
               },
               {
                 "code": 2537692,
@@ -7369,18 +7369,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513165
+                "checkedAt": 1797094362676
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 18",
-            "generatedAt": 1797012513165,
+            "generatedAt": 1797094362676,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "19": {
-          "savedAt": 1797012513307,
+          "savedAt": 1797094362833,
           "closed": false,
           "data": {
             "competition": "TERCERA_EA",
@@ -7429,7 +7429,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513307
+                "checkedAt": 1797094362833
               },
               {
                 "code": 2537702,
@@ -7445,7 +7445,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513307
+                "checkedAt": 1797094362833
               },
               {
                 "code": 2537697,
@@ -7461,7 +7461,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513307
+                "checkedAt": 1797094362833
               },
               {
                 "code": 2537701,
@@ -7477,7 +7477,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513307
+                "checkedAt": 1797094362833
               },
               {
                 "code": 2537699,
@@ -7493,7 +7493,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513307
+                "checkedAt": 1797094362833
               },
               {
                 "code": 2537700,
@@ -7509,7 +7509,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513307
+                "checkedAt": 1797094362833
               },
               {
                 "code": 2537703,
@@ -7525,18 +7525,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513307
+                "checkedAt": 1797094362833
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 19",
-            "generatedAt": 1797012513307,
+            "generatedAt": 1797094362833,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "20": {
-          "savedAt": 1797012513450,
+          "savedAt": 1797094362985,
           "closed": false,
           "data": {
             "competition": "TERCERA_EA",
@@ -7585,7 +7585,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513450
+                "checkedAt": 1797094362985
               },
               {
                 "code": 2537710,
@@ -7601,7 +7601,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513450
+                "checkedAt": 1797094362985
               },
               {
                 "code": 2537709,
@@ -7617,7 +7617,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513450
+                "checkedAt": 1797094362985
               },
               {
                 "code": 2537705,
@@ -7633,7 +7633,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513450
+                "checkedAt": 1797094362985
               },
               {
                 "code": 2537704,
@@ -7649,7 +7649,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513450
+                "checkedAt": 1797094362985
               },
               {
                 "code": 2537707,
@@ -7665,7 +7665,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513450
+                "checkedAt": 1797094362985
               },
               {
                 "code": 2537708,
@@ -7681,18 +7681,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513450
+                "checkedAt": 1797094362985
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 20",
-            "generatedAt": 1797012513450,
+            "generatedAt": 1797094362985,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "21": {
-          "savedAt": 1797012513590,
+          "savedAt": 1797094363139,
           "closed": false,
           "data": {
             "competition": "TERCERA_EA",
@@ -7741,7 +7741,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513590
+                "checkedAt": 1797094363139
               },
               {
                 "code": 2537712,
@@ -7757,7 +7757,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513590
+                "checkedAt": 1797094363139
               },
               {
                 "code": 2537717,
@@ -7773,7 +7773,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513590
+                "checkedAt": 1797094363139
               },
               {
                 "code": 2537716,
@@ -7789,7 +7789,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513590
+                "checkedAt": 1797094363139
               },
               {
                 "code": 2537711,
@@ -7805,7 +7805,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513590
+                "checkedAt": 1797094363139
               },
               {
                 "code": 2537714,
@@ -7821,7 +7821,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513590
+                "checkedAt": 1797094363139
               },
               {
                 "code": 2537715,
@@ -7837,18 +7837,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513590
+                "checkedAt": 1797094363139
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 21",
-            "generatedAt": 1797012513590,
+            "generatedAt": 1797094363139,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "22": {
-          "savedAt": 1797012513732,
+          "savedAt": 1797094363293,
           "closed": false,
           "data": {
             "competition": "TERCERA_EA",
@@ -7897,7 +7897,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513732
+                "checkedAt": 1797094363293
               },
               {
                 "code": 2537724,
@@ -7913,7 +7913,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513732
+                "checkedAt": 1797094363293
               },
               {
                 "code": 2537723,
@@ -7929,7 +7929,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513732
+                "checkedAt": 1797094363293
               },
               {
                 "code": 2537718,
@@ -7945,7 +7945,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513732
+                "checkedAt": 1797094363293
               },
               {
                 "code": 2537720,
@@ -7961,7 +7961,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513732
+                "checkedAt": 1797094363293
               },
               {
                 "code": 2537719,
@@ -7977,7 +7977,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513732
+                "checkedAt": 1797094363293
               },
               {
                 "code": 2537722,
@@ -7993,18 +7993,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513732
+                "checkedAt": 1797094363293
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 22",
-            "generatedAt": 1797012513732,
+            "generatedAt": 1797094363293,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "23": {
-          "savedAt": 1797012513872,
+          "savedAt": 1797094363573,
           "closed": false,
           "data": {
             "competition": "TERCERA_EA",
@@ -8053,7 +8053,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513872
+                "checkedAt": 1797094363573
               },
               {
                 "code": 2537726,
@@ -8069,7 +8069,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513872
+                "checkedAt": 1797094363573
               },
               {
                 "code": 2537727,
@@ -8085,7 +8085,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513872
+                "checkedAt": 1797094363573
               },
               {
                 "code": 2537725,
@@ -8101,7 +8101,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513872
+                "checkedAt": 1797094363573
               },
               {
                 "code": 2537731,
@@ -8117,7 +8117,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513872
+                "checkedAt": 1797094363573
               },
               {
                 "code": 2537729,
@@ -8133,7 +8133,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513872
+                "checkedAt": 1797094363573
               },
               {
                 "code": 2537730,
@@ -8149,18 +8149,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012513872
+                "checkedAt": 1797094363573
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 23",
-            "generatedAt": 1797012513872,
+            "generatedAt": 1797094363573,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "24": {
-          "savedAt": 1797012514013,
+          "savedAt": 1797094363724,
           "closed": false,
           "data": {
             "competition": "TERCERA_EA",
@@ -8209,7 +8209,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012514013
+                "checkedAt": 1797094363724
               },
               {
                 "code": 2537736,
@@ -8225,7 +8225,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012514013
+                "checkedAt": 1797094363724
               },
               {
                 "code": 2537735,
@@ -8241,7 +8241,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012514013
+                "checkedAt": 1797094363724
               },
               {
                 "code": 2537733,
@@ -8257,7 +8257,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012514013
+                "checkedAt": 1797094363724
               },
               {
                 "code": 2537732,
@@ -8273,7 +8273,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012514013
+                "checkedAt": 1797094363724
               },
               {
                 "code": 2537734,
@@ -8289,7 +8289,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012514013
+                "checkedAt": 1797094363724
               },
               {
                 "code": 2537737,
@@ -8305,18 +8305,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012514013
+                "checkedAt": 1797094363724
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 24",
-            "generatedAt": 1797012514013,
+            "generatedAt": 1797094363724,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "25": {
-          "savedAt": 1797012514158,
+          "savedAt": 1797094363877,
           "closed": false,
           "data": {
             "competition": "TERCERA_EA",
@@ -8365,7 +8365,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012514158
+                "checkedAt": 1797094363877
               },
               {
                 "code": 2537741,
@@ -8381,7 +8381,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012514158
+                "checkedAt": 1797094363877
               },
               {
                 "code": 2537740,
@@ -8397,7 +8397,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012514158
+                "checkedAt": 1797094363877
               },
               {
                 "code": 2537739,
@@ -8413,7 +8413,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012514158
+                "checkedAt": 1797094363877
               },
               {
                 "code": 2537742,
@@ -8429,7 +8429,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012514158
+                "checkedAt": 1797094363877
               },
               {
                 "code": 2537744,
@@ -8445,7 +8445,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012514158
+                "checkedAt": 1797094363877
               },
               {
                 "code": 2537745,
@@ -8461,18 +8461,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012514158
+                "checkedAt": 1797094363877
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 25",
-            "generatedAt": 1797012514158,
+            "generatedAt": 1797094363877,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "26": {
-          "savedAt": 1797012514300,
+          "savedAt": 1797094364032,
           "closed": false,
           "data": {
             "competition": "TERCERA_EA",
@@ -8521,7 +8521,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012514300
+                "checkedAt": 1797094364032
               },
               {
                 "code": 2537747,
@@ -8537,7 +8537,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012514300
+                "checkedAt": 1797094364032
               },
               {
                 "code": 2537748,
@@ -8553,7 +8553,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012514300
+                "checkedAt": 1797094364032
               },
               {
                 "code": 2537749,
@@ -8569,7 +8569,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012514300
+                "checkedAt": 1797094364032
               },
               {
                 "code": 2537750,
@@ -8585,7 +8585,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012514300
+                "checkedAt": 1797094364032
               },
               {
                 "code": 2537751,
@@ -8601,7 +8601,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012514300
+                "checkedAt": 1797094364032
               },
               {
                 "code": 2537752,
@@ -8617,12 +8617,12 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797012514300
+                "checkedAt": 1797094364032
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 26",
-            "generatedAt": 1797012514300,
+            "generatedAt": 1797094364032,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
