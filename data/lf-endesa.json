@@ -2,7 +2,7 @@
   "version": 1,
   "seasons": {
     "F2026": {
-      "updatedAt": 1797177453006,
+      "updatedAt": 1797268982298,
       "calendar": [
         {
           "idPartido": 2522775,
@@ -1594,16 +1594,16 @@
           "matchday": "J12",
           "fecha": "13/12/2026",
           "hora": "18:00",
-          "state": "upcoming",
+          "state": "final",
           "teamA": {
             "name": "KUTXABANK ARASKI",
             "classicId": 1008971,
-            "score": ""
+            "score": "58"
           },
           "teamB": {
             "name": "VALENCIA B.C.",
             "classicId": 1008686,
-            "score": ""
+            "score": "98"
           }
         },
         {
@@ -1612,16 +1612,16 @@
           "matchday": "J12",
           "fecha": "13/12/2026",
           "hora": "20:00",
-          "state": "upcoming",
+          "state": "final",
           "teamA": {
             "name": "BAXI FERROL",
             "classicId": 1008918,
-            "score": ""
+            "score": "72"
           },
           "teamB": {
             "name": "DURÁN MAQUINARIA ENSINO",
             "classicId": 1008982,
-            "score": ""
+            "score": "59"
           }
         },
         {
@@ -2456,8 +2456,8 @@
           "idPartido": 2522911,
           "idGrupo": 89975,
           "matchday": "J18",
-          "fecha": "16/01/2027",
-          "hora": "19:00",
+          "fecha": "17/01/2027",
+          "hora": "18:15",
           "state": "upcoming",
           "teamA": {
             "name": "KUTXABANK ARASKI",
@@ -7850,8 +7850,8 @@
           }
         },
         "12": {
-          "savedAt": 1797177449570,
-          "closed": false,
+          "savedAt": 1797268980037,
+          "closed": true,
           "data": {
             "competition": "LF",
             "season": "F2026",
@@ -7905,8 +7905,8 @@
                 ],
                 "stale": false,
                 "label": "Final",
-                "checkedAt": 1797177449568,
-                "timeUnknown": false
+                "timeUnknown": false,
+                "checkedAt": 1797268980037
               },
               {
                 "code": 2522869,
@@ -7924,7 +7924,7 @@
                 ],
                 "stale": false,
                 "label": "Final",
-                "checkedAt": 1797177449568,
+                "checkedAt": 1797268980035,
                 "timeUnknown": false
               },
               {
@@ -7943,7 +7943,7 @@
                 ],
                 "stale": false,
                 "label": "Final",
-                "checkedAt": 1797177449568,
+                "checkedAt": 1797268980035,
                 "timeUnknown": false
               },
               {
@@ -7962,7 +7962,7 @@
                 ],
                 "stale": false,
                 "label": "Final",
-                "checkedAt": 1797177449568,
+                "checkedAt": 1797268980035,
                 "timeUnknown": false
               },
               {
@@ -7981,7 +7981,7 @@
                 ],
                 "stale": false,
                 "label": "Final",
-                "checkedAt": 1797177449568,
+                "checkedAt": 1797268980035,
                 "timeUnknown": false
               },
               {
@@ -8000,7 +8000,7 @@
                 ],
                 "stale": false,
                 "label": "Final",
-                "checkedAt": 1797177449568,
+                "checkedAt": 1797268980035,
                 "timeUnknown": false
               },
               {
@@ -8012,11 +8012,14 @@
                 "away": {
                   "name": "VALENCIA B.C."
                 },
-                "state": "scheduled",
-                "score": null,
+                "state": "final",
+                "score": [
+                  58,
+                  98
+                ],
                 "stale": false,
-                "label": "Pendent",
-                "checkedAt": 1797177449568,
+                "label": "Final",
+                "checkedAt": 1797268980035,
                 "timeUnknown": false
               },
               {
@@ -8028,11 +8031,14 @@
                 "away": {
                   "name": "DURÁN MAQUINARIA ENSINO"
                 },
-                "state": "scheduled",
-                "score": null,
+                "state": "final",
+                "score": [
+                  72,
+                  59
+                ],
                 "stale": false,
-                "label": "Pendent",
-                "checkedAt": 1797177449568,
+                "label": "Final",
+                "checkedAt": 1797268980035,
                 "timeUnknown": false
               }
             ],
@@ -8042,24 +8048,24 @@
                   "name": "Lliga Femenina Endesa",
                   "teams": [
                     {
-                      "name": "AZULMARINO MALLORCA PALMA",
+                      "name": "VALENCIA B.C.",
                       "position": 1,
                       "played": 12,
                       "won": 11,
                       "lost": 1
                     },
                     {
-                      "name": "CASADEMONT ZARAGOZA",
+                      "name": "AZULMARINO MALLORCA PALMA",
                       "position": 2,
                       "played": 12,
                       "won": 11,
                       "lost": 1
                     },
                     {
-                      "name": "VALENCIA B.C.",
+                      "name": "CASADEMONT ZARAGOZA",
                       "position": 3,
-                      "played": 11,
-                      "won": 10,
+                      "played": 12,
+                      "won": 11,
                       "lost": 1
                     },
                     {
@@ -8079,8 +8085,8 @@
                     {
                       "name": "BAXI FERROL",
                       "position": 6,
-                      "played": 11,
-                      "won": 6,
+                      "played": 12,
+                      "won": 7,
                       "lost": 5
                     },
                     {
@@ -8133,21 +8139,21 @@
                       "lost": 9
                     },
                     {
-                      "name": "KUTXABANK ARASKI",
+                      "name": "CELTA FEMXA ZORKA",
                       "position": 14,
-                      "played": 11,
+                      "played": 12,
                       "won": 1,
-                      "lost": 10
+                      "lost": 11
+                    },
+                    {
+                      "name": "KUTXABANK ARASKI",
+                      "position": 15,
+                      "played": 12,
+                      "won": 1,
+                      "lost": 11
                     },
                     {
                       "name": "DURÁN MAQUINARIA ENSINO",
-                      "position": 15,
-                      "played": 11,
-                      "won": 1,
-                      "lost": 10
-                    },
-                    {
-                      "name": "CELTA FEMXA ZORKA",
                       "position": 16,
                       "played": 12,
                       "won": 1,
@@ -8156,18 +8162,18 @@
                   ]
                 }
               ],
-              "at": 1797177449570,
+              "at": 1797268980037,
               "stale": false,
               "refreshing": false
             },
             "standingsNote": "Classificació oficial · Jornada 12",
-            "generatedAt": 1797177449570,
+            "generatedAt": 1797268980037,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "13": {
-          "savedAt": 1797177449757,
+          "savedAt": 1797268980166,
           "closed": false,
           "data": {
             "competition": "LF",
@@ -8220,7 +8226,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177449757
+                "checkedAt": 1797268980166
               },
               {
                 "code": 2522872,
@@ -8236,7 +8242,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177449757
+                "checkedAt": 1797268980166
               },
               {
                 "code": 2522875,
@@ -8252,7 +8258,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177449757
+                "checkedAt": 1797268980166
               },
               {
                 "code": 2522876,
@@ -8268,7 +8274,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177449757
+                "checkedAt": 1797268980166
               },
               {
                 "code": 2522871,
@@ -8284,7 +8290,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177449757
+                "checkedAt": 1797268980166
               },
               {
                 "code": 2522874,
@@ -8300,7 +8306,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177449757
+                "checkedAt": 1797268980166
               },
               {
                 "code": 2522878,
@@ -8316,7 +8322,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177449757
+                "checkedAt": 1797268980166
               },
               {
                 "code": 2522877,
@@ -8332,18 +8338,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177449757
+                "checkedAt": 1797268980166
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 13",
-            "generatedAt": 1797177449757,
+            "generatedAt": 1797268980166,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "14": {
-          "savedAt": 1797177449941,
+          "savedAt": 1797268980293,
           "closed": false,
           "data": {
             "competition": "LF",
@@ -8396,7 +8402,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177449941
+                "checkedAt": 1797268980293
               },
               {
                 "code": 2522884,
@@ -8412,7 +8418,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177449941
+                "checkedAt": 1797268980293
               },
               {
                 "code": 2522886,
@@ -8428,7 +8434,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177449941
+                "checkedAt": 1797268980293
               },
               {
                 "code": 2522883,
@@ -8444,7 +8450,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177449941
+                "checkedAt": 1797268980293
               },
               {
                 "code": 2522885,
@@ -8460,7 +8466,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177449941
+                "checkedAt": 1797268980293
               },
               {
                 "code": 2522882,
@@ -8476,7 +8482,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177449941
+                "checkedAt": 1797268980293
               },
               {
                 "code": 2522880,
@@ -8492,7 +8498,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177449941
+                "checkedAt": 1797268980293
               },
               {
                 "code": 2522881,
@@ -8508,18 +8514,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177449941
+                "checkedAt": 1797268980293
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 14",
-            "generatedAt": 1797177449941,
+            "generatedAt": 1797268980293,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "15": {
-          "savedAt": 1797177450123,
+          "savedAt": 1797268980417,
           "closed": false,
           "data": {
             "competition": "LF",
@@ -8572,7 +8578,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450123
+                "checkedAt": 1797268980417
               },
               {
                 "code": 2522888,
@@ -8588,7 +8594,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450123
+                "checkedAt": 1797268980417
               },
               {
                 "code": 2522889,
@@ -8604,7 +8610,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450123
+                "checkedAt": 1797268980417
               },
               {
                 "code": 2522890,
@@ -8620,7 +8626,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450123
+                "checkedAt": 1797268980417
               },
               {
                 "code": 2522891,
@@ -8636,7 +8642,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450123
+                "checkedAt": 1797268980417
               },
               {
                 "code": 2522892,
@@ -8652,7 +8658,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450123
+                "checkedAt": 1797268980417
               },
               {
                 "code": 2522893,
@@ -8668,7 +8674,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450123
+                "checkedAt": 1797268980417
               },
               {
                 "code": 2522894,
@@ -8684,18 +8690,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450123
+                "checkedAt": 1797268980417
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 15",
-            "generatedAt": 1797177450123,
+            "generatedAt": 1797268980417,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "16": {
-          "savedAt": 1797177450305,
+          "savedAt": 1797268980540,
           "closed": false,
           "data": {
             "competition": "LF",
@@ -8748,7 +8754,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450305
+                "checkedAt": 1797268980540
               },
               {
                 "code": 2522902,
@@ -8764,7 +8770,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450305
+                "checkedAt": 1797268980540
               },
               {
                 "code": 2522897,
@@ -8780,7 +8786,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450305
+                "checkedAt": 1797268980540
               },
               {
                 "code": 2522900,
@@ -8796,7 +8802,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450305
+                "checkedAt": 1797268980540
               },
               {
                 "code": 2522898,
@@ -8812,7 +8818,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450305
+                "checkedAt": 1797268980540
               },
               {
                 "code": 2522895,
@@ -8828,7 +8834,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450305
+                "checkedAt": 1797268980540
               },
               {
                 "code": 2522896,
@@ -8844,7 +8850,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450305
+                "checkedAt": 1797268980540
               },
               {
                 "code": 2522899,
@@ -8860,18 +8866,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450305
+                "checkedAt": 1797268980540
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 16",
-            "generatedAt": 1797177450305,
+            "generatedAt": 1797268980540,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "17": {
-          "savedAt": 1797177450486,
+          "savedAt": 1797268980664,
           "closed": false,
           "data": {
             "competition": "LF",
@@ -8924,7 +8930,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450486
+                "checkedAt": 1797268980664
               },
               {
                 "code": 2522905,
@@ -8940,7 +8946,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450486
+                "checkedAt": 1797268980664
               },
               {
                 "code": 2522908,
@@ -8956,7 +8962,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450486
+                "checkedAt": 1797268980664
               },
               {
                 "code": 2522903,
@@ -8972,7 +8978,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450486
+                "checkedAt": 1797268980664
               },
               {
                 "code": 2522907,
@@ -8988,7 +8994,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450486
+                "checkedAt": 1797268980664
               },
               {
                 "code": 2522909,
@@ -9004,7 +9010,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450486
+                "checkedAt": 1797268980664
               },
               {
                 "code": 2522910,
@@ -9020,7 +9026,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450486
+                "checkedAt": 1797268980664
               },
               {
                 "code": 2522904,
@@ -9036,18 +9042,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450486
+                "checkedAt": 1797268980664
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 17",
-            "generatedAt": 1797177450486,
+            "generatedAt": 1797268980664,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "18": {
-          "savedAt": 1797177450668,
+          "savedAt": 1797268980787,
           "closed": false,
           "data": {
             "competition": "LF",
@@ -9100,7 +9106,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450668
+                "checkedAt": 1797268980787
               },
               {
                 "code": 2522917,
@@ -9116,23 +9122,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450668
-              },
-              {
-                "code": 2522911,
-                "date": "2027-01-16T18:00:00.000Z",
-                "home": {
-                  "name": "KUTXABANK ARASKI"
-                },
-                "away": {
-                  "name": "MIRAI EUSKOTREN"
-                },
-                "state": "scheduled",
-                "score": null,
-                "stale": false,
-                "label": "Pendent",
-                "timeUnknown": false,
-                "checkedAt": 1797177450668
+                "checkedAt": 1797268980787
               },
               {
                 "code": 2522912,
@@ -9148,7 +9138,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450668
+                "checkedAt": 1797268980787
               },
               {
                 "code": 2522914,
@@ -9164,7 +9154,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450668
+                "checkedAt": 1797268980787
               },
               {
                 "code": 2522913,
@@ -9180,7 +9170,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450668
+                "checkedAt": 1797268980787
               },
               {
                 "code": 2522916,
@@ -9196,7 +9186,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450668
+                "checkedAt": 1797268980787
               },
               {
                 "code": 2522918,
@@ -9212,18 +9202,34 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450668
+                "checkedAt": 1797268980787
+              },
+              {
+                "code": 2522911,
+                "date": "2027-01-17T17:15:00.000Z",
+                "home": {
+                  "name": "KUTXABANK ARASKI"
+                },
+                "away": {
+                  "name": "MIRAI EUSKOTREN"
+                },
+                "state": "scheduled",
+                "score": null,
+                "stale": false,
+                "label": "Pendent",
+                "timeUnknown": false,
+                "checkedAt": 1797268980787
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 18",
-            "generatedAt": 1797177450668,
+            "generatedAt": 1797268980787,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "19": {
-          "savedAt": 1797177450862,
+          "savedAt": 1797268980913,
           "closed": false,
           "data": {
             "competition": "LF",
@@ -9276,7 +9282,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450862
+                "checkedAt": 1797268980913
               },
               {
                 "code": 2522923,
@@ -9292,7 +9298,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450862
+                "checkedAt": 1797268980913
               },
               {
                 "code": 2522926,
@@ -9308,7 +9314,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450862
+                "checkedAt": 1797268980913
               },
               {
                 "code": 2522924,
@@ -9324,7 +9330,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450862
+                "checkedAt": 1797268980913
               },
               {
                 "code": 2522919,
@@ -9340,7 +9346,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450862
+                "checkedAt": 1797268980913
               },
               {
                 "code": 2522920,
@@ -9356,7 +9362,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450862
+                "checkedAt": 1797268980913
               },
               {
                 "code": 2522922,
@@ -9372,7 +9378,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450862
+                "checkedAt": 1797268980913
               },
               {
                 "code": 2522925,
@@ -9388,18 +9394,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177450862
+                "checkedAt": 1797268980913
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 19",
-            "generatedAt": 1797177450862,
+            "generatedAt": 1797268980913,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "20": {
-          "savedAt": 1797177451041,
+          "savedAt": 1797268981045,
           "closed": false,
           "data": {
             "competition": "LF",
@@ -9452,7 +9458,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451041
+                "checkedAt": 1797268981045
               },
               {
                 "code": 2522931,
@@ -9468,7 +9474,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451041
+                "checkedAt": 1797268981045
               },
               {
                 "code": 2522934,
@@ -9484,7 +9490,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451041
+                "checkedAt": 1797268981045
               },
               {
                 "code": 2522932,
@@ -9500,7 +9506,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451041
+                "checkedAt": 1797268981045
               },
               {
                 "code": 2522927,
@@ -9516,7 +9522,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451041
+                "checkedAt": 1797268981045
               },
               {
                 "code": 2522928,
@@ -9532,7 +9538,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451041
+                "checkedAt": 1797268981045
               },
               {
                 "code": 2522933,
@@ -9548,7 +9554,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451041
+                "checkedAt": 1797268981045
               },
               {
                 "code": 2522930,
@@ -9564,18 +9570,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451041
+                "checkedAt": 1797268981045
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 20",
-            "generatedAt": 1797177451041,
+            "generatedAt": 1797268981045,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "21": {
-          "savedAt": 1797177451222,
+          "savedAt": 1797268981168,
           "closed": false,
           "data": {
             "competition": "LF",
@@ -9628,7 +9634,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451222
+                "checkedAt": 1797268981168
               },
               {
                 "code": 2522935,
@@ -9644,7 +9650,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451222
+                "checkedAt": 1797268981168
               },
               {
                 "code": 2522938,
@@ -9660,7 +9666,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451222
+                "checkedAt": 1797268981168
               },
               {
                 "code": 2522939,
@@ -9676,7 +9682,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451222
+                "checkedAt": 1797268981168
               },
               {
                 "code": 2522936,
@@ -9692,7 +9698,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451222
+                "checkedAt": 1797268981168
               },
               {
                 "code": 2522937,
@@ -9708,7 +9714,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451222
+                "checkedAt": 1797268981168
               },
               {
                 "code": 2522942,
@@ -9724,7 +9730,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451222
+                "checkedAt": 1797268981168
               },
               {
                 "code": 2522940,
@@ -9740,18 +9746,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451222
+                "checkedAt": 1797268981168
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 21",
-            "generatedAt": 1797177451222,
+            "generatedAt": 1797268981168,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "22": {
-          "savedAt": 1797177451535,
+          "savedAt": 1797268981290,
           "closed": false,
           "data": {
             "competition": "LF",
@@ -9804,7 +9810,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451535
+                "checkedAt": 1797268981290
               },
               {
                 "code": 2522945,
@@ -9820,7 +9826,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451535
+                "checkedAt": 1797268981290
               },
               {
                 "code": 2522946,
@@ -9836,7 +9842,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451535
+                "checkedAt": 1797268981290
               },
               {
                 "code": 2522949,
@@ -9852,7 +9858,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451535
+                "checkedAt": 1797268981290
               },
               {
                 "code": 2522950,
@@ -9868,7 +9874,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451535
+                "checkedAt": 1797268981290
               },
               {
                 "code": 2522948,
@@ -9884,7 +9890,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451535
+                "checkedAt": 1797268981290
               },
               {
                 "code": 2522947,
@@ -9900,7 +9906,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451535
+                "checkedAt": 1797268981290
               },
               {
                 "code": 2522943,
@@ -9916,18 +9922,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451535
+                "checkedAt": 1797268981290
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 22",
-            "generatedAt": 1797177451535,
+            "generatedAt": 1797268981290,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "23": {
-          "savedAt": 1797177451716,
+          "savedAt": 1797268981431,
           "closed": false,
           "data": {
             "competition": "LF",
@@ -9980,7 +9986,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451716
+                "checkedAt": 1797268981431
               },
               {
                 "code": 2522952,
@@ -9996,7 +10002,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451716
+                "checkedAt": 1797268981431
               },
               {
                 "code": 2522956,
@@ -10012,7 +10018,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451716
+                "checkedAt": 1797268981431
               },
               {
                 "code": 2522954,
@@ -10028,7 +10034,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451716
+                "checkedAt": 1797268981431
               },
               {
                 "code": 2522955,
@@ -10044,7 +10050,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451716
+                "checkedAt": 1797268981431
               },
               {
                 "code": 2522957,
@@ -10060,7 +10066,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451716
+                "checkedAt": 1797268981431
               },
               {
                 "code": 2522958,
@@ -10076,7 +10082,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451716
+                "checkedAt": 1797268981431
               },
               {
                 "code": 2522953,
@@ -10092,18 +10098,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451716
+                "checkedAt": 1797268981431
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 23",
-            "generatedAt": 1797177451716,
+            "generatedAt": 1797268981431,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "24": {
-          "savedAt": 1797177451897,
+          "savedAt": 1797268981554,
           "closed": false,
           "data": {
             "competition": "LF",
@@ -10156,7 +10162,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451897
+                "checkedAt": 1797268981554
               },
               {
                 "code": 2522976,
@@ -10172,7 +10178,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451897
+                "checkedAt": 1797268981554
               },
               {
                 "code": 2522980,
@@ -10188,7 +10194,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451897
+                "checkedAt": 1797268981554
               },
               {
                 "code": 2522981,
@@ -10204,7 +10210,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451897
+                "checkedAt": 1797268981554
               },
               {
                 "code": 2522975,
@@ -10220,7 +10226,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451897
+                "checkedAt": 1797268981554
               },
               {
                 "code": 2522978,
@@ -10236,7 +10242,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451897
+                "checkedAt": 1797268981554
               },
               {
                 "code": 2522979,
@@ -10252,7 +10258,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451897
+                "checkedAt": 1797268981554
               },
               {
                 "code": 2522982,
@@ -10268,18 +10274,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177451897
+                "checkedAt": 1797268981554
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 24",
-            "generatedAt": 1797177451897,
+            "generatedAt": 1797268981554,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "25": {
-          "savedAt": 1797177452082,
+          "savedAt": 1797268981677,
           "closed": false,
           "data": {
             "competition": "LF",
@@ -10332,7 +10338,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452082
+                "checkedAt": 1797268981677
               },
               {
                 "code": 2522968,
@@ -10348,7 +10354,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452082
+                "checkedAt": 1797268981677
               },
               {
                 "code": 2522973,
@@ -10364,7 +10370,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452082
+                "checkedAt": 1797268981677
               },
               {
                 "code": 2522972,
@@ -10380,7 +10386,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452082
+                "checkedAt": 1797268981677
               },
               {
                 "code": 2522969,
@@ -10396,7 +10402,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452082
+                "checkedAt": 1797268981677
               },
               {
                 "code": 2522970,
@@ -10412,7 +10418,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452082
+                "checkedAt": 1797268981677
               },
               {
                 "code": 2522971,
@@ -10428,7 +10434,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452082
+                "checkedAt": 1797268981677
               },
               {
                 "code": 2522974,
@@ -10444,18 +10450,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452082
+                "checkedAt": 1797268981677
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 25",
-            "generatedAt": 1797177452082,
+            "generatedAt": 1797268981677,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "26": {
-          "savedAt": 1797177452265,
+          "savedAt": 1797268981800,
           "closed": false,
           "data": {
             "competition": "LF",
@@ -10508,7 +10514,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452265
+                "checkedAt": 1797268981800
               },
               {
                 "code": 2522960,
@@ -10524,7 +10530,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452265
+                "checkedAt": 1797268981800
               },
               {
                 "code": 2522964,
@@ -10540,7 +10546,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452265
+                "checkedAt": 1797268981800
               },
               {
                 "code": 2522965,
@@ -10556,7 +10562,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452265
+                "checkedAt": 1797268981800
               },
               {
                 "code": 2522966,
@@ -10572,7 +10578,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452265
+                "checkedAt": 1797268981800
               },
               {
                 "code": 2522959,
@@ -10588,7 +10594,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452265
+                "checkedAt": 1797268981800
               },
               {
                 "code": 2522962,
@@ -10604,7 +10610,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452265
+                "checkedAt": 1797268981800
               },
               {
                 "code": 2522963,
@@ -10620,18 +10626,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452265
+                "checkedAt": 1797268981800
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 26",
-            "generatedAt": 1797177452265,
+            "generatedAt": 1797268981800,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "27": {
-          "savedAt": 1797177452451,
+          "savedAt": 1797268981925,
           "closed": false,
           "data": {
             "competition": "LF",
@@ -10684,7 +10690,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452451
+                "checkedAt": 1797268981925
               },
               {
                 "code": 2522983,
@@ -10700,7 +10706,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452451
+                "checkedAt": 1797268981925
               },
               {
                 "code": 2522984,
@@ -10716,7 +10722,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452451
+                "checkedAt": 1797268981925
               },
               {
                 "code": 2522986,
@@ -10732,7 +10738,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452451
+                "checkedAt": 1797268981925
               },
               {
                 "code": 2522988,
@@ -10748,7 +10754,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452451
+                "checkedAt": 1797268981925
               },
               {
                 "code": 2522989,
@@ -10764,7 +10770,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452451
+                "checkedAt": 1797268981925
               },
               {
                 "code": 2522987,
@@ -10780,7 +10786,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452451
+                "checkedAt": 1797268981925
               },
               {
                 "code": 2522985,
@@ -10796,18 +10802,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452451
+                "checkedAt": 1797268981925
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 27",
-            "generatedAt": 1797177452451,
+            "generatedAt": 1797268981925,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "28": {
-          "savedAt": 1797177452640,
+          "savedAt": 1797268982048,
           "closed": false,
           "data": {
             "competition": "LF",
@@ -10860,7 +10866,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452640
+                "checkedAt": 1797268982048
               },
               {
                 "code": 2522996,
@@ -10876,7 +10882,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452640
+                "checkedAt": 1797268982048
               },
               {
                 "code": 2522997,
@@ -10892,7 +10898,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452640
+                "checkedAt": 1797268982048
               },
               {
                 "code": 2522994,
@@ -10908,7 +10914,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452640
+                "checkedAt": 1797268982048
               },
               {
                 "code": 2522995,
@@ -10924,7 +10930,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452640
+                "checkedAt": 1797268982048
               },
               {
                 "code": 2522991,
@@ -10940,7 +10946,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452640
+                "checkedAt": 1797268982048
               },
               {
                 "code": 2522992,
@@ -10956,7 +10962,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452640
+                "checkedAt": 1797268982048
               },
               {
                 "code": 2522998,
@@ -10972,18 +10978,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452640
+                "checkedAt": 1797268982048
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 28",
-            "generatedAt": 1797177452640,
+            "generatedAt": 1797268982048,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "29": {
-          "savedAt": 1797177452823,
+          "savedAt": 1797268982173,
           "closed": false,
           "data": {
             "competition": "LF",
@@ -11036,7 +11042,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452823
+                "checkedAt": 1797268982172
               },
               {
                 "code": 2523003,
@@ -11052,7 +11058,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452823
+                "checkedAt": 1797268982172
               },
               {
                 "code": 2523004,
@@ -11068,7 +11074,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452823
+                "checkedAt": 1797268982172
               },
               {
                 "code": 2523006,
@@ -11084,7 +11090,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452823
+                "checkedAt": 1797268982172
               },
               {
                 "code": 2523005,
@@ -11100,7 +11106,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452823
+                "checkedAt": 1797268982172
               },
               {
                 "code": 2523001,
@@ -11116,7 +11122,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452823
+                "checkedAt": 1797268982172
               },
               {
                 "code": 2523002,
@@ -11132,7 +11138,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452823
+                "checkedAt": 1797268982172
               },
               {
                 "code": 2522999,
@@ -11148,18 +11154,18 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177452823
+                "checkedAt": 1797268982172
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 29",
-            "generatedAt": 1797177452823,
+            "generatedAt": 1797268982172,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
         },
         "30": {
-          "savedAt": 1797177453005,
+          "savedAt": 1797268982297,
           "closed": false,
           "data": {
             "competition": "LF",
@@ -11212,7 +11218,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177453005
+                "checkedAt": 1797268982297
               },
               {
                 "code": 2523008,
@@ -11228,7 +11234,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177453005
+                "checkedAt": 1797268982297
               },
               {
                 "code": 2523009,
@@ -11244,7 +11250,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177453005
+                "checkedAt": 1797268982297
               },
               {
                 "code": 2523010,
@@ -11260,7 +11266,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177453005
+                "checkedAt": 1797268982297
               },
               {
                 "code": 2523011,
@@ -11276,7 +11282,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177453005
+                "checkedAt": 1797268982297
               },
               {
                 "code": 2523012,
@@ -11292,7 +11298,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177453005
+                "checkedAt": 1797268982297
               },
               {
                 "code": 2523013,
@@ -11308,7 +11314,7 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177453005
+                "checkedAt": 1797268982297
               },
               {
                 "code": 2523014,
@@ -11324,12 +11330,12 @@
                 "stale": false,
                 "label": "Pendent",
                 "timeUnknown": false,
-                "checkedAt": 1797177453005
+                "checkedAt": 1797268982297
               }
             ],
             "standings": null,
             "standingsNote": "Classificació oficial · Jornada 30",
-            "generatedAt": 1797177453005,
+            "generatedAt": 1797268982297,
             "scheduleStale": false,
             "scheduleRefreshing": false
           }
