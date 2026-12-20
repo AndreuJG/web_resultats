@@ -26,3 +26,13 @@ test('holiday lights blink alternately only when motion is allowed and stay lit 
   const outside = css.replace(/@media \(prefers-reduced-motion:no-preference\)\{header:after\{[^}]*\}\}/, '');
   assert.doesNotMatch(outside, /animation:llumetes/);
 });
+
+test('holiday header adds still snow behind the title at every width', async () => {
+  const css = await seasonalStyle(Date.UTC(2026, 11, 20, 12)).text();
+  const header = css.match(/\nheader\{[^}]*\}/)[0];
+  assert.equal((header.match(/url\(/g) || []).length, 2);
+  assert.match(header, /repeat-x 0 22px #85283a;background-size:192px auto,240px 96px/);
+  assert.match(css, /header\{background-size:110px auto,240px 96px;/);
+  assert.match(css, /header\{background-size:76px auto,200px 80px;/);
+  assert.doesNotMatch(css, /header\{[^}]*animation/);
+});
