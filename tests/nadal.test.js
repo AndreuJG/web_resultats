@@ -14,3 +14,15 @@ test('Madrid holiday CSS switches at both local midnights every year and expires
     }
   }
 });
+
+test('holiday lights blink alternately only when motion is allowed and stay lit otherwise', async () => {
+  const css = await seasonalStyle(Date.UTC(2026, 11, 20, 12)).text();
+  assert.match(css, /header:after\{background:url\([^)]*\) repeat-x 0 -48px/);
+  assert.match(css, /@keyframes llumetes\{0%,49\.9%\{background-position:0 0\}50%,100%\{background-position:0 -24px\}\}/);
+  const animated = css.match(/animation:llumetes[^;}]*/g) || [];
+  assert.ok(animated.length > 0);
+  assert.match(css, /@-webkit-keyframes llumetes\{/);
+  assert.match(css, /-webkit-animation:llumetes 1\.8s infinite/);
+  const outside = css.replace(/@media \(prefers-reduced-motion:no-preference\)\{header:after\{[^}]*\}\}/, '');
+  assert.doesNotMatch(outside, /animation:llumetes/);
+});
