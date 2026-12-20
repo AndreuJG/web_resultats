@@ -291,4 +291,4 @@ Mostra real del 31/10/2026: la fitxa de Coruña–Tenerife avançava a 91–89, 
 
 ### Nadal a la pista
 
-De l’1 de desembre al 6 de gener inclosos, segons Europe/Madrid, la portada, les competicions, TV i les estadístiques FEB mostren la capçalera granat amb pilotes de Nadal. El navegador demana un full d’estils compartit a /nadal.css. La funció de TV el retorna abans de consultar les fonts esportives. Fora de temporada està buit. La memòria cau dura com a màxim un dia i caduca en arribar al canvi de temporada. El canvi es veu en obrir o recarregar la pàgina, sense JavaScript ni animacions.
+De l’1 de desembre al 6 de gener inclosos, segons Europe/Madrid, la portada, les competicions, TV i les estadístiques FEB mostren la capçalera granat amb pilotes de Nadal i una garlanda de llumetes estàtiques. Els dos dibuixos SVG van dins del mateix full CSS. El navegador demana un full d’estils compartit a /nadal.css. La funció de TV el retorna abans de consultar les fonts esportives. Fora de temporada està buit. La memòria cau dura com a màxim un dia i caduca en arribar al canvi de temporada. El canvi es veu en obrir o recarregar la pàgina, sense JavaScript ni animacions.
