@@ -288,3 +288,7 @@ El calendari HTML pot quedar congelat mentre la fitxa oficial avança. Per als p
 Durant el directe també es contrasten les rutes general i de jornada encara que la puntuació no recule, per detectar un calendari que no avança. La consulta auxiliar té un límit de 2,5 segons. Es tria una observació oficial completa amb identitat coherent; no es prenen màxims independents dels dos equips. Les consultes de detall es limiten als partits visibles propers o actius, sense tasques periòdiques quan no hi ha visites.
 
 Mostra real del 31/10/2026: la fitxa de Coruña–Tenerife avançava a 91–89, quart 4 i 00:29 mentre el calendari encara mostrava 89–86. La nova lectura resol aquesta discrepància observada, però no garanteix que el servei oficial mai porte retard.
+
+### Nadal a la pista
+
+De l’1 de desembre al 6 de gener inclosos, segons Europe/Madrid, la portada, les competicions, TV i les estadístiques FEB mostren la capçalera granat amb pilotes de Nadal. El navegador demana un full d’estils compartit a /nadal.css. La funció de TV el retorna abans de consultar les fonts esportives. Fora de temporada està buit. La memòria cau dura com a màxim un dia i caduca en arribar al canvi de temporada. El canvi es veu en obrir o recarregar la pàgina, sense JavaScript ni animacions.

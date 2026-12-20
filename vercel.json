@@ -4,6 +4,7 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "rewrites": [
+    { "source": "/nadal.css", "destination": "/api/televisio?estil=nadal" },
     {
       "source": "/eurolliga.html",
       "destination": "/api/eurolliga"
