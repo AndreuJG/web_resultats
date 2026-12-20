@@ -1,4 +1,6 @@
 .git/
 dist/
 node_modules/
+.claude/
+CLAUDE.local.md
 .env*

@@ -5,6 +5,27 @@ L'agent principal conserva les decisions, implementa, integra i t'entrega el res
 Les instruccions d'`AGENTS.md` demanen que delegue quan la tasca ho justifique.
 No has de crear xats ni repartir tu la faena.
 
+## Alternar entre Claude Code i Codex
+
+Obri la mateixa carpeta del repositori en els dos clients. Per començar amb
+Claude Code des del terminal, executa `claude` a l'arrel del projecte.
+Amb `/memory` pots comprovar la importació de [AGENTS.md](../AGENTS.md)
+des de [CLAUDE.md](../CLAUDE.md). Amb `/agents` pots revisar els perfils
+[fonts-oficials](../.claude/agents/fonts-oficials.md) i [revisor](../.claude/agents/revisor.md).
+El principal executa les proves i facilita el diff al revisor de Claude Code.
+
+Acaba la tasca en un client abans d'editar els mateixos fitxers amb l'altre.
+Els dos veuen els canvis locals si obrin la mateixa carpeta. Per canviar d'ordinador,
+puja els canvis pendents de validació a una branca de treball, perquè publicar
+en `main` desplega la web. A l'altre ordinador, actualitza la còpia neta amb
+`git pull --ff-only` en la mateixa branca. Els xats no se sincronitzen. Deixa les decisions duradores
+en la documentació i indica les tasques pendents en reprendre la conversa.
+
+Pots començar el nou xat així:
+
+> Llig les instruccions del projecte i el README. Revisa l'estat de Git i els
+> últims commits. Resumeix on estem abans de fer canvis.
+
 ## Quan es delega
 
 - Un canvi menut de text o presentació: habitualment un sol agent.
@@ -42,7 +63,7 @@ dependre que el client recarregue la configuració durant la conversa.
 Si no hi ha eines de subagents, el principal ho indica i continua individualment.
 Les instruccions de lectura dels rols no creen un sandbox separat.
 
-En aquest xat s'han llegit les instruccions durant la preparació. En un altre xat
+En un xat nou
 del mateix projecte, Codex carrega `AGENTS.md` segons les seues regles de descoberta.
 La disponibilitat d'eines i les polítiques del client continuen tenint prioritat.
 

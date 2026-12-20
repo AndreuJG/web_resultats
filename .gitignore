@@ -1,4 +1,7 @@
 node_modules/
+.claude/settings.local.json
+.claude/worktrees/
+CLAUDE.local.md
 *.tmp.json
 *.tmp.html
 dist/

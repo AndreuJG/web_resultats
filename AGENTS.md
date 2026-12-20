@@ -6,7 +6,8 @@
 - Aquest projecte demana explícitament usar subagents quan hi haja una tasca independent que aporte valor: investigar una font oficial, diagnosticar una discrepància o revisar un canvi amb risc de regressions. El principal decideix quan convé, sense demanar de nou a l'usuari que organitze els agents.
 - Per a retocs menuts o tasques estretament dependents, treballa amb un sol agent. No delegues només per complir una quota.
 - Usa com a màxim dos subagents simultanis, sense delegació recursiva. Hereta el model i l'esforç del principal, llevat que l'usuari indique una altra preferència.
-- Rols disponibles: `fonts_oficials` i `revisor`, definits en `.codex/agents/`. Si el client no carrega agents personalitzats, llig el TOML corresponent i passa les seues `developer_instructions` en el missatge d'un subagent genèric.
+- Codex usa `fonts_oficials` i `revisor` de `.codex/agents/`. Claude Code usa `fonts-oficials` i `revisor` de `.claude/agents/`. Si el client no carrega els perfils, passa les instruccions del perfil corresponent a un subagent genèric si està disponible.
+- Quan canvies de client, consulta l'estat de Git i els últims commits per reprendre la faena. Els xats són independents. Mantín les regles comunes en `AGENTS.md` i actualitza els dos perfils equivalents quan canvie un rol.
 - Abans de delegar, fixa l'objectiu, l'abast, les evidències esperades i si es permet escriure. Els rols de suport són de lectura per instrucció; el principal és qui edita i integra. No són una barrera de permisos del sistema.
 - El principal continua la faena independent, espera els resultats necessaris i resol les discrepàncies abans de donar el treball per acabat. Resumeix les conclusions sense obligar l'usuari a obrir altres xats.
 - Si les eines de subagents no estan disponibles, continua amb un sol agent i explica breument aquesta limitació. No simules una revisió independent.

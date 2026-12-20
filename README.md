@@ -20,7 +20,7 @@ Inclou Lliga Endesa masculina, Lliga Femenina Endesa, Eurolliga masculina i feme
 
 ### Treball amb agents
 
-El projecte inclou instruccions en `AGENTS.md` i dos rols de suport en `.codex/agents/`: investigació de fonts oficials i revisió de regressions. Continua en un únic xat del projecte; l'agent principal delega quan aporta valor i integra el resultat. Els retocs menuts es fan amb un sol agent. Guia i exemples: [Treballar amb agents](docs/treball-amb-agents.md).
+Pots obrir aquest mateix repositori amb Claude Code o Codex. [CLAUDE.md](CLAUDE.md) importa les [instruccions comunes](AGENTS.md). Els dos clients tenen perfils per a investigar fonts oficials i revisar regressions. Consulta [com alternar entre clients](docs/treball-amb-agents.md).
 
 ### Entorn local
 
